@@ -1,0 +1,73 @@
+/* Task 4 — селекторы */
+p {
+    color: black;
+    font-size: 18px;
+}
+
+.highlight {
+    color: green;
+}
+
+#main-heading {
+    font-size: 40px;
+}
+
+/* Task 7 — div */
+.header {
+    background-color: lightblue;
+    padding: 10px;
+}
+
+.main {
+    background-color: white;
+    padding: 20px;
+}
+
+.footer {
+    background-color: lightgray;
+    padding: 10px;
+}
+
+/* Task 8 — box model */
+.box {
+    border: 2px solid black;
+    margin: 10px;
+    padding: 20px;
+}
+
+/* Task 9 — position */
+.static {
+    position: static;
+}
+
+.relative {
+    position: relative;
+    left: 20px;
+}
+
+.absolute {
+    position: absolute;
+    top: 50px;
+}
+
+/* Task 10 — размеры */
+.box {
+    width: 50%;
+}
+
+/* Task 11 — float */
+.left {
+    float: left;
+    width: 50%;
+    background-color: lightcoral;
+}
+
+.right {
+    float: right;
+    width: 50%;
+    background-color: lightgreen;
+}
+
+.clear {
+    clear: both;
+}
